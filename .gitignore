@@ -1,0 +1,10 @@
+node_modules/
+web-ui/node_modules/
+web-ui/dist/
+simulation/home_sim.out
+*.vcd
+.DS_Store
+*.o
+build/
+*.bit
+*.log
